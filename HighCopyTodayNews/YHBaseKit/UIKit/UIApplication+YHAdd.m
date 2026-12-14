@@ -143,7 +143,15 @@
 
 + (CGFloat)statusBarHeight
 {
-    
+    // The status bar is taller on devices with a notch / Dynamic Island, so ask the window scene.
+    for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
+        if ([scene isKindOfClass:[UIWindowScene class]]) {
+            CGFloat height = ((UIWindowScene *)scene).statusBarManager.statusBarFrame.size.height;
+            if (height > 0) {
+                return height;
+            }
+        }
+    }
     return 20.f;
 }
 

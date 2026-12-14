@@ -7,7 +7,6 @@
 //
 
 #import "AppDelegate.h"
-#import "TTTabBarController.h"
 @interface AppDelegate ()
 
 @end
@@ -18,12 +17,7 @@
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
     
-    self.window = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
-    self.window.backgroundColor = [UIColor whiteColor];
-    [self.window makeKeyAndVisible];
-    TTTabBarController *tabBarController = [[TTTabBarController alloc] init];
-    self.window.rootViewController = tabBarController;
-
+    // The window is created in SceneDelegate (UIScene lifecycle).
     return YES;
 }
 
