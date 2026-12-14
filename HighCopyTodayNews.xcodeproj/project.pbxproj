@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		51D402A329ED196C63BA7B44 /* MockData in Resources */ = {isa = PBXBuildFile; fileRef = A7FA38C75794053F189C22BA /* MockData */; };
+		A208025D2FF25D0034CFD409 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FB2901DCC02D47588EEDBFFF /* SceneDelegate.m */; };
+		CBDD4C39A2315CD7770FE1F9 /* TTMockData.m in Sources */ = {isa = PBXBuildFile; fileRef = 4C037DA1DAE0656ED24656D3 /* TTMockData.m */; };
+		56BE46FEBB199B225B9FD8BB /* CategoryStore.m in Sources */ = {isa = PBXBuildFile; fileRef = A82ED3F4EAA0249E4B5DC30A /* CategoryStore.m */; };
 		3F4358501F3029A1006E5499 /* Const.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F43584F1F3029A1006E5499 /* Const.m */; };
 		3F4358541F302AE7006E5499 /* TTBaseNetwork.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F4358531F302AE7006E5499 /* TTBaseNetwork.m */; };
 		3F4358571F302C19006E5499 /* TTHomeRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F4358561F302C19006E5499 /* TTHomeRequest.m */; };
@@ -42,7 +46,7 @@
 		3F935D271F428FC2003E36E8 /* TTLayOutGroupPicCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F935D261F428FC2003E36E8 /* TTLayOutGroupPicCell.m */; };
 		3F935D2A1F428FF4003E36E8 /* TTLayOutRightPicCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F935D291F428FF4003E36E8 /* TTLayOutRightPicCell.m */; };
 		3FA15F5E1F2ECFF800F6A9DD /* TTTopBar.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FA15F5D1F2ECFF800F6A9DD /* TTTopBar.m */; };
-		3FA15F611F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.mm in Sources */ = {isa = PBXBuildFile; fileRef = 3FA15F601F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.mm */; };
+		3FA15F611F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FA15F601F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.m */; };
 		3FA15F6A1F2F23A400F6A9DD /* CategoryAddView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FA15F691F2F23A400F6A9DD /* CategoryAddView.m */; };
 		3FA20E281F31CDA900893704 /* CategoryCollectionViewFlowLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FA20E271F31CDA900893704 /* CategoryCollectionViewFlowLayout.m */; };
 		3FAF5A841F2EB99500799CE7 /* NSDate+YYAdd.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FAF5A771F2EB99500799CE7 /* NSDate+YYAdd.m */; };
@@ -53,8 +57,8 @@
 		3FAF5A891F2EB99500799CE7 /* UIView+YHAdd.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FAF5A811F2EB99500799CE7 /* UIView+YHAdd.m */; };
 		3FAF5A8A1F2EB99500799CE7 /* YYCGUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FAF5A831F2EB99500799CE7 /* YYCGUtilities.m */; };
 		3FDE88A51F3A93C6008D11F3 /* TTFullScreenLoadingView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FDE88A41F3A93C6008D11F3 /* TTFullScreenLoadingView.m */; };
-		3FE659441F304DA70093DD62 /* CategoryTitleModel.mm in Sources */ = {isa = PBXBuildFile; fileRef = 3FE659431F304DA70093DD62 /* CategoryTitleModel.mm */; };
-		3FE659471F3054050093DD62 /* ArticleCategoryManagerView.mm in Sources */ = {isa = PBXBuildFile; fileRef = 3FE659461F3054050093DD62 /* ArticleCategoryManagerView.mm */; };
+		3FE659441F304DA70093DD62 /* CategoryTitleModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FE659431F304DA70093DD62 /* CategoryTitleModel.m */; };
+		3FE659471F3054050093DD62 /* ArticleCategoryManagerView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FE659461F3054050093DD62 /* ArticleCategoryManagerView.m */; };
 		3FE6594A1F3062320093DD62 /* CategoryCollectionReusableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FE659491F3062320093DD62 /* CategoryCollectionReusableView.m */; };
 		3FE6594D1F3069540093DD62 /* CategoryMeCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FE6594C1F3069540093DD62 /* CategoryMeCollectionViewCell.m */; };
 		3FE659501F306C220093DD62 /* CategoryAddCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FE6594F1F306C220093DD62 /* CategoryAddCollectionViewCell.m */; };
@@ -79,8 +83,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A7FA38C75794053F189C22BA /* MockData */ = {isa = PBXFileReference; lastKnownFileType = folder; path = MockData; sourceTree = "<group>"; };
+		FB2901DCC02D47588EEDBFFF /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		EFB4DB19D5DB8D601EE694A2 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		4C037DA1DAE0656ED24656D3 /* TTMockData.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TTMockData.m; sourceTree = "<group>"; };
+		C66A746B65650D662D057627 /* TTMockData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TTMockData.h; sourceTree = "<group>"; };
+		A82ED3F4EAA0249E4B5DC30A /* CategoryStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CategoryStore.m; sourceTree = "<group>"; };
+		BA9C06170CCA38E668366587 /* CategoryStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CategoryStore.h; sourceTree = "<group>"; };
 		190CE709B22DBF0FA2F13FE5 /* libPods-HighCopyTodayNews.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-HighCopyTodayNews.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		3F43584E1F3029A1006E5499 /* Const.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = Const.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F43584E1F3029A1006E5499 /* Const.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = Const.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F43584F1F3029A1006E5499 /* Const.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = Const.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F4358521F302AE7006E5499 /* TTBaseNetwork.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TTBaseNetwork.h; sourceTree = "<group>"; };
 		3F4358531F302AE7006E5499 /* TTBaseNetwork.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTBaseNetwork.m; sourceTree = "<group>"; };
@@ -88,7 +99,7 @@
 		3F4358561F302C19006E5499 /* TTHomeRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTHomeRequest.m; sourceTree = "<group>"; };
 		3F462CB71F2ADA7100268EA4 /* HighCopyTodayNews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HighCopyTodayNews.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3F462CBB1F2ADA7300268EA4 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		3F462CBD1F2ADA7300268EA4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = AppDelegate.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F462CBD1F2ADA7300268EA4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = AppDelegate.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F462CBE1F2ADA7300268EA4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = AppDelegate.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F462CC61F2ADA7400268EA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3F462CC91F2ADA7400268EA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -118,27 +129,27 @@
 		3F71A5101F3C3D980043B7EB /* UILabel+VerticalAlign.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UILabel+VerticalAlign.m"; sourceTree = "<group>"; };
 		3F72A22F1F442EAC00EA3721 /* TTWeiboDetailsVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TTWeiboDetailsVC.h; sourceTree = "<group>"; };
 		3F72A2301F442EAC00EA3721 /* TTWeiboDetailsVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTWeiboDetailsVC.m; sourceTree = "<group>"; };
-		3F72A2321F444F3A00EA3721 /* BaseViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = BaseViewController.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F72A2321F444F3A00EA3721 /* BaseViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = BaseViewController.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F72A2331F444F3A00EA3721 /* BaseViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = BaseViewController.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F73236D1F32B66700B40928 /* YYFPSLabel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = YYFPSLabel.h; sourceTree = "<group>"; };
 		3F73236E1F32B66700B40928 /* YYFPSLabel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = YYFPSLabel.m; sourceTree = "<group>"; };
 		3F73236F1F32B66700B40928 /* YYWeakProxy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = YYWeakProxy.h; sourceTree = "<group>"; };
 		3F7323701F32B66700B40928 /* YYWeakProxy.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = YYWeakProxy.m; sourceTree = "<group>"; };
-		3F76CA3B1F3413F100A08EE1 /* LoadingButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = LoadingButton.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F76CA3B1F3413F100A08EE1 /* LoadingButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = LoadingButton.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F76CA3C1F3413F100A08EE1 /* LoadingButton.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = LoadingButton.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3F76CA3E1F344B9E00A08EE1 /* FeedFocusonTableViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FeedFocusonTableViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F76CA3E1F344B9E00A08EE1 /* FeedFocusonTableViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FeedFocusonTableViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F76CA3F1F344B9E00A08EE1 /* FeedFocusonTableViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = FeedFocusonTableViewCell.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3F76CA411F3450A600A08EE1 /* FeedNewsModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FeedNewsModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F76CA411F3450A600A08EE1 /* FeedNewsModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FeedNewsModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F76CA421F3450A600A08EE1 /* FeedNewsModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = FeedNewsModel.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3F76CA441F34520800A08EE1 /* FeedNewJsonModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FeedNewJsonModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F76CA441F34520800A08EE1 /* FeedNewJsonModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FeedNewJsonModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F76CA451F34520800A08EE1 /* FeedNewJsonModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = FeedNewJsonModel.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3F76CA471F34528200A08EE1 /* FocusonMainModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FocusonMainModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F76CA471F34528200A08EE1 /* FocusonMainModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FocusonMainModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F76CA481F34528200A08EE1 /* FocusonMainModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = FocusonMainModel.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F78CA601F330DD900FA0565 /* TTListShowViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TTListShowViewController.h; sourceTree = "<group>"; };
 		3F78CA611F330DD900FA0565 /* TTListShowViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTListShowViewController.m; sourceTree = "<group>"; };
-		3F78CA631F331C7500FA0565 /* FocusonViewCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FocusonViewCollectionViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F78CA631F331C7500FA0565 /* FocusonViewCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FocusonViewCollectionViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F78CA641F331C7500FA0565 /* FocusonViewCollectionViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = FocusonViewCollectionViewCell.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3F78CA661F33283700FA0565 /* FocusonModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FocusonModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3F78CA661F33283700FA0565 /* FocusonModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = FocusonModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F78CA671F33283700FA0565 /* FocusonModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = FocusonModel.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3F8D09B31F380371008CBCFC /* MJDrawAnimationHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MJDrawAnimationHeader.h; sourceTree = "<group>"; };
 		3F8D09B41F380371008CBCFC /* MJDrawAnimationHeader.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MJDrawAnimationHeader.m; sourceTree = "<group>"; };
@@ -150,13 +161,13 @@
 		3F935D291F428FF4003E36E8 /* TTLayOutRightPicCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTLayOutRightPicCell.m; sourceTree = "<group>"; };
 		3FA15F5C1F2ECFF800F6A9DD /* TTTopBar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TTTopBar.h; sourceTree = "<group>"; };
 		3FA15F5D1F2ECFF800F6A9DD /* TTTopBar.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTTopBar.m; sourceTree = "<group>"; };
-		3FA15F5F1F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = ArticleTabBarStyleNewsListViewController.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
-		3FA15F601F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; lineEnding = 0; path = ArticleTabBarStyleNewsListViewController.mm; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
-		3FA15F681F2F23A400F6A9DD /* CategoryAddView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryAddView.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3FA15F5F1F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = ArticleTabBarStyleNewsListViewController.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		3FA15F601F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = ArticleTabBarStyleNewsListViewController.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		3FA15F681F2F23A400F6A9DD /* CategoryAddView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryAddView.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3FA15F691F2F23A400F6A9DD /* CategoryAddView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CategoryAddView.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3FA20E261F31CDA900893704 /* CategoryCollectionViewFlowLayout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryCollectionViewFlowLayout.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3FA20E261F31CDA900893704 /* CategoryCollectionViewFlowLayout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryCollectionViewFlowLayout.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3FA20E271F31CDA900893704 /* CategoryCollectionViewFlowLayout.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CategoryCollectionViewFlowLayout.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3FAF5A751F2EB99500799CE7 /* MacrocDefine.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = MacrocDefine.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3FAF5A751F2EB99500799CE7 /* MacrocDefine.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = MacrocDefine.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3FAF5A761F2EB99500799CE7 /* NSDate+YYAdd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDate+YYAdd.h"; sourceTree = "<group>"; };
 		3FAF5A771F2EB99500799CE7 /* NSDate+YYAdd.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDate+YYAdd.m"; sourceTree = "<group>"; };
 		3FAF5A781F2EB99500799CE7 /* NSString+YHAdd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+YHAdd.h"; sourceTree = "<group>"; };
@@ -175,15 +186,15 @@
 		3FAF5AA41F2EBB3600799CE7 /* PrefixHeader.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = PrefixHeader.pch; path = ../PrefixHeader.pch; sourceTree = "<group>"; };
 		3FDE88A31F3A93C6008D11F3 /* TTFullScreenLoadingView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TTFullScreenLoadingView.h; sourceTree = "<group>"; };
 		3FDE88A41F3A93C6008D11F3 /* TTFullScreenLoadingView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TTFullScreenLoadingView.m; sourceTree = "<group>"; };
-		3FE659421F304DA70093DD62 /* CategoryTitleModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryTitleModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
-		3FE659431F304DA70093DD62 /* CategoryTitleModel.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; lineEnding = 0; path = CategoryTitleModel.mm; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
-		3FE659451F3054050093DD62 /* ArticleCategoryManagerView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = ArticleCategoryManagerView.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
-		3FE659461F3054050093DD62 /* ArticleCategoryManagerView.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; lineEnding = 0; path = ArticleCategoryManagerView.mm; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
-		3FE659481F3062320093DD62 /* CategoryCollectionReusableView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryCollectionReusableView.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3FE659421F304DA70093DD62 /* CategoryTitleModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryTitleModel.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		3FE659431F304DA70093DD62 /* CategoryTitleModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CategoryTitleModel.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		3FE659451F3054050093DD62 /* ArticleCategoryManagerView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = ArticleCategoryManagerView.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		3FE659461F3054050093DD62 /* ArticleCategoryManagerView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = ArticleCategoryManagerView.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		3FE659481F3062320093DD62 /* CategoryCollectionReusableView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryCollectionReusableView.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3FE659491F3062320093DD62 /* CategoryCollectionReusableView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CategoryCollectionReusableView.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3FE6594B1F3069540093DD62 /* CategoryMeCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryMeCollectionViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3FE6594B1F3069540093DD62 /* CategoryMeCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryMeCollectionViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3FE6594C1F3069540093DD62 /* CategoryMeCollectionViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CategoryMeCollectionViewCell.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		3FE6594E1F306C220093DD62 /* CategoryAddCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryAddCollectionViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		3FE6594E1F306C220093DD62 /* CategoryAddCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CategoryAddCollectionViewCell.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		3FE6594F1F306C220093DD62 /* CategoryAddCollectionViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CategoryAddCollectionViewCell.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		4A163CB7B17D77E22D7609A7 /* Pods-HighCopyTodayNews.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HighCopyTodayNews.debug.xcconfig"; path = "Pods/Target Support Files/Pods-HighCopyTodayNews/Pods-HighCopyTodayNews.debug.xcconfig"; sourceTree = "<group>"; };
 		DD9CCA9D0302CDDB3454FBFE /* Pods-HighCopyTodayNews.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HighCopyTodayNews.release.xcconfig"; path = "Pods/Target Support Files/Pods-HighCopyTodayNews/Pods-HighCopyTodayNews.release.xcconfig"; sourceTree = "<group>"; };
@@ -260,6 +271,13 @@
 		3F462CB91F2ADA7100268EA4 /* HighCopyTodayNews */ = {
 			isa = PBXGroup;
 			children = (
+				A7FA38C75794053F189C22BA /* MockData */,
+				FB2901DCC02D47588EEDBFFF /* SceneDelegate.m */,
+				EFB4DB19D5DB8D601EE694A2 /* SceneDelegate.h */,
+				4C037DA1DAE0656ED24656D3 /* TTMockData.m */,
+				C66A746B65650D662D057627 /* TTMockData.h */,
+				A82ED3F4EAA0249E4B5DC30A /* CategoryStore.m */,
+				BA9C06170CCA38E668366587 /* CategoryStore.h */,
 				3FAF5AA31F2EBAD500799CE7 /* TodayMacroHeader.h */,
 				3F71A50B1F3C3D2C0043B7EB /* Category */,
 				3F4358511F302AC2006E5499 /* Network */,
@@ -372,7 +390,7 @@
 			isa = PBXGroup;
 			children = (
 				3FA15F5F1F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.h */,
-				3FA15F601F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.mm */,
+				3FA15F601F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.m */,
 				3F78CA601F330DD900FA0565 /* TTListShowViewController.h */,
 				3F78CA611F330DD900FA0565 /* TTListShowViewController.m */,
 				3F72A22F1F442EAC00EA3721 /* TTWeiboDetailsVC.h */,
@@ -385,7 +403,7 @@
 			isa = PBXGroup;
 			children = (
 				3FE659421F304DA70093DD62 /* CategoryTitleModel.h */,
-				3FE659431F304DA70093DD62 /* CategoryTitleModel.mm */,
+				3FE659431F304DA70093DD62 /* CategoryTitleModel.m */,
 				3F78CA661F33283700FA0565 /* FocusonModel.h */,
 				3F78CA671F33283700FA0565 /* FocusonModel.m */,
 				3F76CA411F3450A600A08EE1 /* FeedNewsModel.h */,
@@ -408,7 +426,7 @@
 				3FA15F681F2F23A400F6A9DD /* CategoryAddView.h */,
 				3FA15F691F2F23A400F6A9DD /* CategoryAddView.m */,
 				3FE659451F3054050093DD62 /* ArticleCategoryManagerView.h */,
-				3FE659461F3054050093DD62 /* ArticleCategoryManagerView.mm */,
+				3FE659461F3054050093DD62 /* ArticleCategoryManagerView.m */,
 				3FE659481F3062320093DD62 /* CategoryCollectionReusableView.h */,
 				3FE659491F3062320093DD62 /* CategoryCollectionReusableView.m */,
 				3FE6594B1F3069540093DD62 /* CategoryMeCollectionViewCell.h */,
@@ -598,6 +616,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51D402A329ED196C63BA7B44 /* MockData in Resources */,
 				3F462CCA1F2ADA7400268EA4 /* LaunchScreen.storyboard in Resources */,
 				3F4AF5BE1F45340E001BC3D1 /* TTWeiboCommentCell.xib in Resources */,
 				3F462CC71F2ADA7400268EA4 /* Assets.xcassets in Resources */,
@@ -627,7 +646,7 @@
 			files = (
 			);
 			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-HighCopyTodayNews/Pods-HighCopyTodayNews-resources.sh",
+				"${PODS_ROOT}/Target Support Files/Pods-HighCopyTodayNews/Pods-HighCopyTodayNews-resources.sh",
 				"${PODS_ROOT}/IQKeyboardManager/IQKeyboardManager/Resources/IQKeyboardManager.bundle",
 				"${PODS_ROOT}/MJRefresh/MJRefresh/MJRefresh.bundle",
 			);
@@ -638,7 +657,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-HighCopyTodayNews/Pods-HighCopyTodayNews-resources.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-HighCopyTodayNews/Pods-HighCopyTodayNews-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		65A64435BC50925DB82BAC27 /* [CP] Check Pods Manifest.lock */ = {
@@ -666,13 +685,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A208025D2FF25D0034CFD409 /* SceneDelegate.m in Sources */,
+				CBDD4C39A2315CD7770FE1F9 /* TTMockData.m in Sources */,
+				56BE46FEBB199B225B9FD8BB /* CategoryStore.m in Sources */,
 				3FA20E281F31CDA900893704 /* CategoryCollectionViewFlowLayout.m in Sources */,
 				3F935D2A1F428FF4003E36E8 /* TTLayOutRightPicCell.m in Sources */,
 				3F4358541F302AE7006E5499 /* TTBaseNetwork.m in Sources */,
 				3F76CA401F344B9E00A08EE1 /* FeedFocusonTableViewCell.m in Sources */,
 				3FAF5A841F2EB99500799CE7 /* NSDate+YYAdd.m in Sources */,
 				3F462CBF1F2ADA7300268EA4 /* AppDelegate.m in Sources */,
-				3FA15F611F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.mm in Sources */,
+				3FA15F611F2EDB6700F6A9DD /* ArticleTabBarStyleNewsListViewController.m in Sources */,
 				3FAF5A871F2EB99500799CE7 /* UIColor+YHAdd.m in Sources */,
 				3F7323711F32B66700B40928 /* YYFPSLabel.m in Sources */,
 				3F462CF21F2B03D500268EA4 /* TTTabbar.m in Sources */,
@@ -705,13 +727,13 @@
 				3F78CA681F33283700FA0565 /* FocusonModel.m in Sources */,
 				3F8D09B51F380371008CBCFC /* MJDrawAnimationHeader.m in Sources */,
 				3F7323721F32B66700B40928 /* YYWeakProxy.m in Sources */,
-				3FE659471F3054050093DD62 /* ArticleCategoryManagerView.mm in Sources */,
+				3FE659471F3054050093DD62 /* ArticleCategoryManagerView.m in Sources */,
 				3FAF5A881F2EB99500799CE7 /* UIImage+YHAdd.m in Sources */,
 				3F76CA3D1F3413F100A08EE1 /* LoadingButton.m in Sources */,
 				3FAF5A861F2EB99500799CE7 /* UIApplication+YHAdd.m in Sources */,
 				3F4AF5B61F4530C0001BC3D1 /* WeiboCommentModel.m in Sources */,
 				3FAF5A891F2EB99500799CE7 /* UIView+YHAdd.m in Sources */,
-				3FE659441F304DA70093DD62 /* CategoryTitleModel.mm in Sources */,
+				3FE659441F304DA70093DD62 /* CategoryTitleModel.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -799,7 +821,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -841,7 +863,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				VALIDATE_PRODUCT = YES;
@@ -857,7 +879,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "$(SRCROOT)/PrefixHeader.pch";
 				INFOPLIST_FILE = HighCopyTodayNews/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.hack.HighCopyTodayNews;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -873,7 +895,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "$(SRCROOT)/PrefixHeader.pch";
 				INFOPLIST_FILE = HighCopyTodayNews/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.hack.HighCopyTodayNews;
 				PRODUCT_NAME = "$(TARGET_NAME)";
