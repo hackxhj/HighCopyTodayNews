@@ -1,0 +1,106 @@
+{
+  "message": "success",
+  "data": {
+    "data": [
+      {
+        "category": "news_hot",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "热点"
+      },
+      {
+        "category": "news_society",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "社会"
+      },
+      {
+        "category": "news_entertainment",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "娱乐"
+      },
+      {
+        "category": "news_tech",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "科技"
+      },
+      {
+        "category": "news_sports",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "体育"
+      },
+      {
+        "category": "news_finance",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "财经"
+      },
+      {
+        "category": "news_military",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "军事"
+      },
+      {
+        "category": "news_world",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "国际"
+      },
+      {
+        "category": "news_car",
+        "default_add": 1,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "汽车"
+      }
+    ]
+  }
+}

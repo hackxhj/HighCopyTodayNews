@@ -1,0 +1,117 @@
+{
+  "message": "success",
+  "data": {
+    "data": [
+      {
+        "category": "news_history",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "历史"
+      },
+      {
+        "category": "news_food",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "美食"
+      },
+      {
+        "category": "news_travel",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "旅游"
+      },
+      {
+        "category": "news_health",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "健康"
+      },
+      {
+        "category": "news_edu",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "教育"
+      },
+      {
+        "category": "news_game",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "游戏"
+      },
+      {
+        "category": "digital",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "数码"
+      },
+      {
+        "category": "news_fashion",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "时尚"
+      },
+      {
+        "category": "news_baby",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "育儿"
+      },
+      {
+        "category": "news_astrology",
+        "default_add": 0,
+        "tip_new": 0,
+        "web_url": "",
+        "concern_id": "",
+        "icon_url": "",
+        "flags": 0,
+        "type": 4,
+        "name": "星座"
+      }
+    ]
+  }
+}

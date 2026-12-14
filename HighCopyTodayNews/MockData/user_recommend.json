@@ -1,0 +1,101 @@
+{
+  "err_no": 0,
+  "message": "success",
+  "user_cards": [
+    {
+      "user": {
+        "info": {
+          "user_id": 900001,
+          "user_auth_info": "",
+          "avatar_url": "",
+          "name": "iOS 开发者小站",
+          "desc": "分享 iOS 开发经验",
+          "schema": ""
+        },
+        "relation": {
+          "is_friend": 0,
+          "is_following": 0,
+          "is_followed": 0
+        }
+      },
+      "recommend_type": 1,
+      "recommend_reason": "离线示例推荐"
+    },
+    {
+      "user": {
+        "info": {
+          "user_id": 900002,
+          "user_auth_info": "",
+          "avatar_url": "",
+          "name": "Objective-C 老兵",
+          "desc": "十年 OC 老司机",
+          "schema": ""
+        },
+        "relation": {
+          "is_friend": 0,
+          "is_following": 0,
+          "is_followed": 0
+        }
+      },
+      "recommend_type": 1,
+      "recommend_reason": "离线示例推荐"
+    },
+    {
+      "user": {
+        "info": {
+          "user_id": 900003,
+          "user_auth_info": "",
+          "avatar_url": "",
+          "name": "独立开发日记",
+          "desc": "一个人做 App 的日常",
+          "schema": ""
+        },
+        "relation": {
+          "is_friend": 0,
+          "is_following": 0,
+          "is_followed": 0
+        }
+      },
+      "recommend_type": 1,
+      "recommend_reason": "离线示例推荐"
+    },
+    {
+      "user": {
+        "info": {
+          "user_id": 900004,
+          "user_auth_info": "",
+          "avatar_url": "",
+          "name": "UI 动效实验室",
+          "desc": "动画与交互细节",
+          "schema": ""
+        },
+        "relation": {
+          "is_friend": 0,
+          "is_following": 0,
+          "is_followed": 0
+        }
+      },
+      "recommend_type": 1,
+      "recommend_reason": "离线示例推荐"
+    },
+    {
+      "user": {
+        "info": {
+          "user_id": 900005,
+          "user_auth_info": "",
+          "avatar_url": "",
+          "name": "开源周刊",
+          "desc": "每周精选开源项目",
+          "schema": ""
+        },
+        "relation": {
+          "is_friend": 0,
+          "is_following": 0,
+          "is_followed": 0
+        }
+      },
+      "recommend_type": 1,
+      "recommend_reason": "离线示例推荐"
+    }
+  ]
+}
