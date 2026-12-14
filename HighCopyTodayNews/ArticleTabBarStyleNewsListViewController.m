@@ -15,7 +15,7 @@
 #import <YYModel/YYModel.h>
 #import "ArticleCategoryManagerView.h"
 #import "UIApplication+YHAdd.h"
-#import <WCDB/WCDB.h>
+#import "CategoryStore.h"
 #import "CategoryTitleModel.h"
 #import "TTListShowViewController.h"
 
@@ -24,7 +24,7 @@
 @property(nonatomic,strong) TTTopBar *topBarView;
 @property(nonatomic,strong) CategoryAddView *categoryAdd;
 @property(nonatomic,strong) ArticleCategoryManagerView *cateGoryManagerView;
-@property(nonatomic,strong) WCTDatabase *database;
+@property(nonatomic,strong) CategoryStore *store;
 @property(nonatomic,strong) UIView *fengLineView;
 @end
 
@@ -58,16 +58,14 @@
 
 -(void)initDB{
  
-     NSString *path = [TTDBPath stringByAppendingPathComponent:NSStringFromClass(self.class)];
-    _database = [[WCTDatabase alloc] initWithPath:path];
-    BOOL ret = [_database createTableAndIndexesOfName:TTCategoryTitleModelMe withClass:CategoryTitleModel.class];
+    _store = [[CategoryStore alloc] initWithName:TTCategoryTitleModelMe];
  
 }
 
 
 -(void)getCacheData
 {
-    NSArray<CategoryTitleModel *> *datas=[_database getObjectsOfClass:CategoryTitleModel.class fromTable:TTCategoryTitleModelMe limit:20];
+    NSArray<CategoryTitleModel *> *datas=[_store loadCategoriesWithLimit:20];
  
     dispatch_async(dispatch_get_main_queue(), ^{
         if(datas.count!=0)
@@ -94,7 +92,7 @@
               [weakSelf.cateGoryManagerView addMeCategory:titlesArr];
                
                dispatch_async(dispatch_get_global_queue(0, 0), ^{
-                    BOOL result=[_database insertOrReplaceObjects:titlesArr into:TTCategoryTitleModelMe];
+                    [_store saveCategories:titlesArr];
                });
     
               NSLog(@"刷新数据！");

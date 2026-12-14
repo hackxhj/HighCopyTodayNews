@@ -16,7 +16,7 @@
 #import <YYModel/YYModel.h>
 #import "CategoryCollectionViewFlowLayout.h"
 #import "YYFPSLabel.h"
-#import <WCDB/WCDB.h>
+#import "CategoryStore.h"
 
 @interface ArticleCategoryManagerView ()<UICollectionViewDelegate,UICollectionViewDataSource,CategoryCollectionReusableViewDelegate,CategoryMeCollectionViewCellDelegate,UIGestureRecognizerDelegate>
 
@@ -34,7 +34,7 @@
 
 @property (nonatomic, strong) UILongPressGestureRecognizer *longPress;
 @property (nonatomic, strong) UIPanGestureRecognizer *panGestureRecognizer;
-@property(nonatomic,strong) WCTDatabase *database;
+@property(nonatomic,strong) CategoryStore *store;
 
 @end
 
@@ -58,14 +58,12 @@ static NSString *const headeridentify=@"headeridentify";
 
 -(void)initDB{
     
-     NSString *path = [TTDBPath stringByAppendingPathComponent:NSStringFromClass(self.class)];
-     _database = [[WCTDatabase alloc] initWithPath:path];
-     BOOL ret = [_database createTableAndIndexesOfName:TTCategoryTitleModelOther withClass:CategoryTitleModel.class];
+     _store = [[CategoryStore alloc] initWithName:TTCategoryTitleModelOther];
     
 }
 -(void)getCacheData
 {
-   NSArray<CategoryTitleModel *> *datas=[_database getObjectsOfClass:CategoryTitleModel.class fromTable:TTCategoryTitleModelOther limit:100];
+   NSArray<CategoryTitleModel *> *datas=[_store loadCategoriesWithLimit:100];
     
     dispatch_async(dispatch_get_main_queue(), ^{
         if(datas.count!=0)
@@ -110,7 +108,7 @@ static NSString *const headeridentify=@"headeridentify";
             
             dispatch_async(dispatch_get_global_queue(0, 0), ^{
                  
-                BOOL result=[_database insertOrReplaceObjects:titlesArr into:TTCategoryTitleModelOther];
+                [_store saveCategories:titlesArr];
 
              });
             NSLog(@"刷新数据!");
